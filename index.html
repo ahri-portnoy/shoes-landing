@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שירו לו - קולקציית נעלי ספורט</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0a0a0a; color: #fff; line-height: 1.6; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  
+  /* Header */
+  header { background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%); border-bottom: 3px solid #ff003c; padding: 20px 0; position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 28px; font-weight: bold; color: #ff003c; letter-spacing: 2px; text-transform: uppercase; }
+  .logo span { color: #fff; }
+  
+  /* Hero */
+  .hero { height: 90vh; background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; overflow: hidden; }
+  .hero h1 { font-size: 4rem; margin-bottom: 20px; background: linear-gradient(to right, #fff, #ff003c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p { font-size: 1.3rem; margin-bottom: 40px; color: #aaa; }
+  .hero-image { width: 300px; height: 300px; background: linear-gradient(135deg, #ff003c, #000); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 100px; animation: float 3s ease-in-out infinite; margin-bottom: 40px; border: 4px solid #fff; box-shadow: 0 0 50px rgba(255, 0, 60, 0.3); }
+  
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+  
+  /* Collections */
+  .collections { padding: 80px 0; background: #0a0a0a; }
+  .section-title { font-size: 2.5rem; text-align: center; margin-bottom: 50px; color: #fff; }
+  .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+  .product-card { background: #1a1a1a; border-radius: 15px; overflow: hidden; transition: transform 0.3s; border: 1px solid #333; }
+  .product-card:hover { transform: translateY(-10px); border-color: #ff003c; }
+  .product-image { width: 100%; height: 250px; background: linear-gradient(135deg, #ff003c, #000); display: flex; align-items: center; justify-content: center; font-size: 80px; position: relative; overflow: hidden; }
+  .product-image::before { content: '׀'; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%); transform: translateX(-100%); animation: shine 2s infinite; }
+  @keyframes shine { 100% { transform: translateX(100%); } }
+  .product-info { padding: 25px; }
+  .product-name { font-size: 1.4rem; margin-bottom: 10px; color: #fff; }
+  .product-price { font-size: 1.2rem; color: #ff003c; font-weight: bold; margin-bottom: 15px; }
+  .product-desc { font-size: 0.95rem; color: #888; margin-bottom: 20px; }
+  .buy-btn { background: #ff003c; color: #fff; border: none; padding: 12px 30px; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: background 0.3s; width: 100%; }
+  .buy-btn:hover { background: #cc0033; }
+  
+  /* Stats */
+  .stats { background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%); padding: 60px 0; border-top: 1px solid #333; border-bottom: 1px solid #333; }
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+  .stat-item { padding: 30px; }
+  .stat-number { font-size: 3rem; font-weight: bold; color: #ff003c; display: block; margin-bottom: 10px; }
+  .stat-label { color: #888; font-size: 1.1rem; }
+  
+  /* Footer */
+  footer { background: #0a0a0a; padding: 40px 0; text-align: center; border-top: 1px solid #333; }
+  .footer-text { color: #666; font-size: 0.95rem; }
+  
+  /* Responsive */
+  @media (max-width: 768px) { .hero h1 { font-size: 2.5rem; } .hero-image { width: 200px; height: 200px; font-size: 60px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">שירו לו <span>| שיר לנעליים</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-image">👟</div>
+  <h1>נעלי ספורט</h1>
+  <p>איכות, נוחות ועיצוב מרהיב בצעד אחד קדימה</p>
+</section>
+
+<section class="collections">
+  <div class="container">
+    <h2 class="section-title">הקולקציה החדשה</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image">👟</div>
+        <div class="product-info">
+          <div class="product-name">רunner פרו</div>
+          <div class="product-price">₪399</div>
+          <div class="product-desc">נעל ריצה מקצועית עם ריפוד מתקדם ואחיזה מושלמת לכל משטח.</div>
+          <button class="buy-btn">קנו עכשיו</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">👟</div>
+        <div class="product-info">
+          <div class="product-name">סטריט ווקר</div>
+          <div class="product-price">₪299</div>
+          <div class="product-desc">נעל יומיומית לסגנון אורבני, נוחה להליכה ארוכה בעיר.</div>
+          <button class="buy-btn">קנו עכשיו</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">👟</div>
+        <div class="product-info">
+          <div class="product-name">פיטנס אליט</div>
+          <div class="product-price">₪449</div>
+          <div class="product-desc">נעל אימונים לעיצוב וחיטוב עם תמיכה בקרסול וריפוד כפול.</div>
+          <button class="buy-btn">קנו עכשיו</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">5000+</span>
+        <span class="stat-label">זוגות נמכרו</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">4.9/5</span>
+        <span class="stat-label">דירוג לקוחות</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">חינם</span>
+        <span class="stat-label">משלוח עד הבית</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-text">© 2026 שירו לו - כל הזכויות שמורות</div>
+  </div>
+</footer>
+
+</body>
+</html>
